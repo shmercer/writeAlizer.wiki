@@ -3,4 +3,4 @@ The process used to
 ## R Packages Used
 
 ##Steps
-![](https://www.dropbox.com/s/gg52w0a7gz3mc11/model_flow_chart.png)
+![](https://blogs.ubc.ca/mercer/files/2020/05/model_flow_chart.png)
