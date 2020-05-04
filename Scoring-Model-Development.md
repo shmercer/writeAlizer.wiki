@@ -23,5 +23,7 @@ The following flowchart provides an overview of the scoring model development wo
 Depending on the specific scoring model, ReaderBench, Coh-Metrix, and/or GAMET output files were imported into R using functions similar to the import_XXXX.R functions in writeAlizer (see [https://github.com/shmercer/writeAlizer/blob/master/R/file_utilities.R](https://github.com/shmercer/writeAlizer/blob/master/R/file_utilities.R))
 
 ### 2. Pre-Process Data
-Two types of data pre-processing functions were done with the -preProcess()_ function in _caret_:
-1. Predictors from the output file were trimmed 
+Two types of automated data pre-processing were done using the -preProcess()_ function in _caret_:
+1. Type 1 (Select Predictors)
+   * Predictors from the output file with near zero variance (defined based on defaults in the [nearZeroVar()](https://www.rdocumentation.org/packages/caret/versions/6.0-76/topics/nearZeroVar) function) were removed, and the remaining predictors were standardized.
+   * Highly correlated | _r_ __<__ .90 | 
