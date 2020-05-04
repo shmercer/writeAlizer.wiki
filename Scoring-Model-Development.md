@@ -15,4 +15,5 @@ These algorithms are described in detail in the following references (among othe
 * Kuhn, M., & Johnson, K. (2013). _Applied predictive modeling._ Springer. [https://doi.org/10.1007/978-1-4614-6849-3](https://doi.org/10.1007/978-1-4614-6849-3) 
 
 ## Steps
+The following flowchart provides an overview of the scoring model development workflow, with more details on some steps provided below.
 ![](https://blogs.ubc.ca/mercer/files/2020/05/model_flow_chart.png)
