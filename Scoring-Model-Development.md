@@ -1,10 +1,18 @@
 # Scoring Model Development
 The general process used to generate all scoring models is presented below.
-## R Packages Used
+## Predictive Algorithms and R Packages Used
 The _[caret](https://cran.r-project.org/web/packages/caret/index.html)_ and _[caretEnsemble](https://cran.r-project.org/web/packages/caretEnsemble/index.html)_ packages were used as wrappers for the following predictive algorithms:
-1. Random forest regression (package _[randomForest](https://cran.r-project.org/web/packages/randomForest/index.html)_)
-2. Cubist regression (package _[Cubist](https://cran.r-project.org/package=Cubist)_)
-3. Support vector machines with a radial kernel (package _[kernlab](https://cran.r-project.org/package=kernlab)_)
-4. Elastic net regression (package _[glmnet](https://cran.r-project.org/package=glmnet)_)
+* Random forest regression (package _[randomForest](https://cran.r-project.org/web/packages/randomForest/index.html)_)
+* Cubist regression (package _[Cubist](https://cran.r-project.org/package=Cubist)_)
+* Support vector machines with a radial kernel (package _[kernlab](https://cran.r-project.org/package=kernlab)_)
+* Elastic net regression (package _[glmnet](https://cran.r-project.org/package=glmnet)_)
+* Bagged multivariate adaptive regression splines (package _[earth](https://cran.r-project.org/package=earth)_)
+* Stochastic gradient boosted trees (package _[gbm](https://cran.r-project.org/package=gbm)_)
+* Partial least squares regression (package _[pls](https://cran.r-project.org/package=pls)_)
+
+These algorithms are described in detail in the following references (among others):
+* Hastie, T., Tibshirani, R., & Friedman, J. (2009). _The elements of statistical learning: Data mining, inference, and prediction_ (2nd ed.). Springer. [https://doi.org/10.1007/b94608](https://doi.org/10.1007/b94608)
+* Kuhn, M., & Johnson, K. (2013). _Applied predictive modeling._ Springer. [https://doi.org/10.1007/978-1-4614-6849-3](https://doi.org/10.1007/978-1-4614-6849-3) 
+
 ## Steps
 ![](https://blogs.ubc.ca/mercer/files/2020/05/model_flow_chart.png)
