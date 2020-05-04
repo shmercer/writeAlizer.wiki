@@ -1,1 +1,8 @@
-Welcome to the writeAlizer wiki!
+# Welcome to the writeAlizer wiki!
+
+## Table of Contents
+* A general description of the steps that were used to develop all scoring models.
+* Scoring details for each available model, including the relative importance of each ReaderBench or Coh-Metrix indicator.
+* A worked example demonstrating how to generate automated quality scores, with sample R code.
+
+
