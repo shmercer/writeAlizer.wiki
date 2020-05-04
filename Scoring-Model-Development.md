@@ -19,5 +19,5 @@ The following flowchart provides an overview of the scoring model development wo
 
 ![](https://blogs.ubc.ca/mercer/files/2020/05/model_flow_chart.png)
 
-###Import Data
+### Import Data
 Depending on the specific scoring model, ReaderBench, Coh-Metrix, and/or GAMET output files were imported into R using functions similar to the import_XXXX.R functions in writeAlizer (see [https://github.com/shmercer/writeAlizer/blob/master/R/file_utilities.R](https://github.com/shmercer/writeAlizer/blob/master/R/file_utilities.R))
