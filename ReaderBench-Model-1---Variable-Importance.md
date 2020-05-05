@@ -1,3 +1,4 @@
+[table](https://github.com/shmercer/writeAlizer/wiki/pdfs/rb_mod1a_varimp_table.pdf)
 | ReaderBench Metric | Overall | gbm | pls | svm | glmnet | rf | MARS | cubist |
 | ------| ----- | ----- | ----- | ----- | ----- | ----- | ----- | -----|
 | WdEnt | 14.61 | 40.66 | 2.49 | 1.93 | 13.17 | 3.98| 62.12 | 19.56 |
