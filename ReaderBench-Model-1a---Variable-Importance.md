@@ -1,8 +1,8 @@
 # Relative Importance of Each Metric
 
-# ReaderBench Model 1a
+## ReaderBench Model 1a
 
-Each column sums to 100 (so values can be interpreted as % contibution to the model).
+Each column sums to 100 (so values can be interpreted as % contribution to the model).
 
 Abbreviations:
 * all = ensemble model
