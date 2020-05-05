@@ -1,8 +1,14 @@
-# Relative Importance of Each Metric
+# Ensemble Weightings and Metric Importance
 
 ## ReaderBench Model 1a
 
-Each column sums to 100 (so values can be interpreted as % contribution to the model).
+This model used ReaderBench scores from 7 min narrative writing samples ("If I had a magic pencil...") from 136 students in the fall of Grades 2-5 (Mercer et al., 2019) to predict holistic writing quality on the samples (elo ratings calculated paired comparisons).
+
+Highly correlated ReaderBench metrics (_r_ > |.90|) were excluded during pre-processing (see section on [Scoring Model Development](https://github.com/shmercer/writeAlizer/wiki/Scoring-Model-Development) for more details).
+
+Mercer, S. H., Keller-Margulis, M. A., Faith, E. L., Reid, E. K., & Ochs, S. (2019). The potential for automated text evaluation to improve the technical adequacy of written expression curriculum-based measurement. _Learning Disability Quarterly, 42_, 117-128. [https://doi.org/10.1177/0731948718803296](https://doi.org/10.1177/0731948718803296)
+
+### Algorithm Weightings in Ensemble
 
 Abbreviations:
 * all = ensemble model
@@ -14,7 +20,17 @@ Abbreviations:
 * mars = bagged multivariate adaptive regression splines
 * cube = cubist regression
 
-Abbreviated ReaderBench metric names can be found [here](https://git.readerbench.com/ReaderBench/ReaderBench/-/wikis/core-concepts/complexity-indices). Some metric names are shortened further below to improve the display of the table.
+The table below presents the linear weightings of each algorithm for the ensemble model.
+
+| Intercept | gbm     | pls    | svm     | enet    | rf     | mars   | cube   |
+|:----------|:--------|:-------|:--------|:--------|:-------|:-------|:-------|
+| -3.9077   | -0.1323 | 0.4789 | -0.0963 | -0.0361 | 0.3985 | 0.1297 | 0.3442 |
+
+### Metric Importance in Each Algorithm and Ensemble
+
+Each column sums to 100 (so values can be interpreted as % contribution to the model).
+
+ReaderBench metric names can be found [here](https://git.readerbench.com/ReaderBench/ReaderBench/-/wikis/core-concepts/complexity-indices). Some metric names are abbreviated more to improve the display of the table.
 
 
 
