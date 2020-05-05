@@ -25,11 +25,11 @@ Depending on the specific scoring model, ReaderBench, Coh-Metrix, and/or GAMET o
 
 ### 2. Pre-Process Data
 Two types of automated data pre-processing were done using the [_preProcess()_](https://www.rdocumentation.org/packages/caret/versions/6.0-86/topics/preProcess) function in _caret_:
-1. Type 1 (Select Predictors)
+* Type 1 (Select Predictors)
    * Predictors from the output file with near zero variance (defined based on defaults in the [_nearZeroVar()_](https://www.rdocumentation.org/packages/caret/versions/6.0-76/topics/nearZeroVar) function) were removed, and the remaining predictors were standardized.
    * Highly correlated | _r_ > .90 | predictors were identified, with the predictor that had the highest mean correlation with all of the other predictors removed.
    * The reduced set of predictors was submitted to the next step of the analysis.
-2. Type 2 (Extract Principal Components)
+* Type 2 (Extract Principal Components)
    * Predictors from the output file with near zero variance (defined based on defaults in the [_nearZeroVar()_](https://www.rdocumentation.org/packages/caret/versions/6.0-76/topics/nearZeroVar) function) were removed, and the remaining predictors were standardized.
    * Enough principal components to retain 95% of the total variance in the predictors were extracted.
    * Principal component scores were submitted to the next step of the analysis.
@@ -37,13 +37,13 @@ Two types of automated data pre-processing were done using the [_preProcess()_](
 ### 3. Determine Optimal Tuning Parameters
 
 The following tuning hyperparameters were optimized based on resampling (repeated 10 fold) in _caret_. Each algorithm was tuned separately. Full descriptions of the tuning parameters are available in each package's documentation.
-1. Random forest regression: mtry
-2. Cubist regression: committees, neighbors
-3. Support vector machines: sigma, C
-4. Elastic net regression: alpha, lambda
-5. Bagged multivariate adaptive regression splines: nprune, degree
-6. Stochastic gradient boosted trees: n.trees, interaction.depth, shrinkage, n.minobsinnode
-7. Partial least squares regression: ncomp
+* Random forest regression: mtry
+* Cubist regression: committees, neighbors
+* Support vector machines: sigma, C
+* Elastic net regression: alpha, lambda
+* Bagged multivariate adaptive regression splines: nprune, degree
+* Stochastic gradient boosted trees: n.trees, interaction.depth, shrinkage, n.minobsinnode
+* Partial least squares regression: ncomp
 
 ### 4. Final/Optimal Model for each Algorithm
 
