@@ -47,7 +47,7 @@ The following tuning hyperparameters were optimized based on resampling (repeate
 
 ### 4. Final/Optimal Model for each Algorithm
 
-A model for each algorithm was fit with the hyperparameters set to the optimal values found in Step 3, with bootstrapped (1000 samples) resampling-based cross-validation so that an ensemble model (weighting each algorithm) could be built based on the resamples. This step was done with the _caretList()_ function of the _caretEnsemble_ package. This process is illustrated in more detail in the _caretEnsemble_ vignette: [https://cran.r-project.org/web/packages/caretEnsemble/vignettes/caretEnsemble-intro.html](https://cran.r-project.org/web/packages/caretEnsemble/vignettes/caretEnsemble-intro.html)
+A model for each algorithm was fit with the hyperparameters set to the optimal values found in Step 3, with bootstrapped (1000 samples) resampling-based cross-validation so that an ensemble model (weighting each algorithm) could be built based on the resamples. This step was done with the [_caretList()_](https://www.rdocumentation.org/packages/caretEnsemble/versions/2.0.1/topics/caretList) function of the _caretEnsemble_ package. This process is illustrated in more detail in the _caretEnsemble_ vignette: [https://cran.r-project.org/web/packages/caretEnsemble/vignettes/caretEnsemble-intro.html](https://cran.r-project.org/web/packages/caretEnsemble/vignettes/caretEnsemble-intro.html)
 
 ### 5. Estimate an Ensemble Model to Combine the Algorithms
 
