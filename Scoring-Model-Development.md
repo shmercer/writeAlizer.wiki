@@ -13,12 +13,12 @@ The _[caret](https://cran.r-project.org/web/packages/caret/index.html)_ and _[ca
 
 These algorithms are described in detail in the following references (among others):
 * Hastie, T., Tibshirani, R., & Friedman, J. (2009). _The elements of statistical learning: Data mining, inference, and prediction_ (2nd ed.). Springer. [https://doi.org/10.1007/b94608](https://doi.org/10.1007/b94608)
-* Kuhn, M., & Johnson, K. (2013). _Applied predictive modeling._ Springer. [https://doi.org/10.1007/978-1-4614-6849-3](https://doi.org/10.1007/978-1-4614-6849-3) 
+* Kuhn, M., & Johnson, K. (2013). _Applied predictive modeling._ Springer. [https://doi.org/10.1007/978-1-4614-6849-3](https://doi.org/10.1007/978-1-4614-6849-3)
 
 ## Steps
 The following flowchart provides an overview of the scoring model development workflow, with more details on some steps provided below.
 
-![](https://blogs.ubc.ca/mercer/files/2020/05/model_flow_chart2.png)
+![](/images/model_flow_chart2.png)
 
 ### 1. Import Data
 Depending on the specific scoring model, ReaderBench, Coh-Metrix, and/or GAMET output files were imported into R using functions similar to the import_XXXX.R functions in writeAlizer (see [https://github.com/shmercer/writeAlizer/blob/master/R/file_utilities.R](https://github.com/shmercer/writeAlizer/blob/master/R/file_utilities.R))
