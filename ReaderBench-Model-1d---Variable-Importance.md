@@ -2,7 +2,13 @@
 
 ## ReaderBench Model 1d
 
-Each column sums to 100 (so values can be interpreted as % contribution to the model).
+This model used ReaderBench scores from 7 min narrative writing samples ("If I had a magic pencil...") from 136 students in the fall of Grades 2-5 (Mercer et al., 2019) to predict holistic writing quality on the samples (elo ratings calculated from paired comparisons).
+
+Principal component scores were generated during data pre-processing (see section on [Scoring Model Development](https://github.com/shmercer/writeAlizer/wiki/Scoring-Model-Development) for more details).
+
+Mercer, S. H., Keller-Margulis, M. A., Faith, E. L., Reid, E. K., & Ochs, S. (2019). The potential for automated text evaluation to improve the technical adequacy of written expression curriculum-based measurement. _Learning Disability Quarterly, 42_, 117-128. [https://doi.org/10.1177/0731948718803296](https://doi.org/10.1177/0731948718803296)
+
+### Algorithm Weightings in Ensemble
 
 Abbreviations:
 * all = ensemble model
@@ -14,7 +20,17 @@ Abbreviations:
 * mars = bagged multivariate adaptive regression splines
 * cube = cubist regression
 
-PC1 = 1st principal component extracted, ...
+The table below presents the linear weightings of each algorithm for the ensemble model.
+
+| Intercept | gbm    | pls    | svm    | enet    | rf     | mars   | cube   |
+|:----------|:-------|:-------|:-------|:--------|:-------|:-------|:-------|
+| -8.4195   | 0.0406 | 0.8127 | 0.0694 | -0.0509 | 0.1058 | 0.0038 | 0.0448 |
+
+### Metric Importance in Each Algorithm and Ensemble
+
+Each column sums to 100 (so values can be interpreted as % contribution to the model).
+
+PC1 = scores on 1st principal component extracted, ...
 
 Note: Importance is unavailable for support vector machines when PCA-based
 pre-processing is used (so all values for svm are 0).
