@@ -1,3 +1,23 @@
+# Relative Importance of Each Metric
+
+# ReaderBench Model 1a
+
+Each column sums to 100 (so values can be interpreted as % contibution to the model).
+
+Abbreviations:
+* all = ensemble model
+* gbm = stochastic gradient boosted trees
+* pls = partial least squares regression
+* svm = support vector machines
+* enet = elastic net regression
+* rf = random forest regression
+* mars = bagged multivariate adaptive regression splines
+* cube = cubist regression
+
+Abbreviated ReaderBench metric names can be found [here](https://git.readerbench.com/ReaderBench/ReaderBench/-/wikis/core-concepts/complexity-indices). Some metric names are shortened further below to improve the display of the table.
+
+
+
 | Metric                   | all   | gbm   | pls  | svm  | enet  | rf   | mars  | cube  |
 |:-------------------------|:------|:------|:-----|:-----|:------|:-----|:------|:------|
 | WdEnt                    | 14.61 | 40.66 | 2.49 | 1.93 | 13.17 | 3.97 | 62.12 | 19.56 |
