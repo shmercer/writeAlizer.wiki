@@ -24,7 +24,7 @@ The following flowchart provides an overview of the scoring model development wo
 Depending on the specific scoring model, ReaderBench, Coh-Metrix, and/or GAMET output files were imported into R using functions similar to the import_XXXX.R functions in writeAlizer (see [https://github.com/shmercer/writeAlizer/blob/master/R/file_utilities.R](https://github.com/shmercer/writeAlizer/blob/master/R/file_utilities.R))
 
 ### 2. Pre-Process Data
-Two types of automated data pre-processing were done using the -preProcess()_ function in _caret_:
+Two types of automated data pre-processing were done using the [_preProcess()_](https://www.rdocumentation.org/packages/caret/versions/6.0-86/topics/preProcess) function in _caret_:
 1. Type 1 (Select Predictors)
    * Predictors from the output file with near zero variance (defined based on defaults in the [nearZeroVar()](https://www.rdocumentation.org/packages/caret/versions/6.0-76/topics/nearZeroVar) function) were removed, and the remaining predictors were standardized.
    * Highly correlated | _r_ > .90 | predictors were identified, with the predictor that had the highest mean correlation with all of the other predictors removed.
@@ -51,11 +51,11 @@ A model for each algorithm was fit with the hyperparameters set to the optimal v
 
 ### 5. Estimate an Ensemble Model to Combine the Algorithms
 
-The _caretEnsemble()_ function was used to determine the optimal linear weighting of the algorithms that minimized RMSE (i.e., discrepancy between actual writing quality scores and predicted quality scores) in the resamples from Step 4. The _varImp()_ function of _caretEnsemble_ was used to generate estimates of relative predictor importance for the overall ensemble model and for each individual algorithm.
+The [_caretEnsemble()_](https://www.rdocumentation.org/packages/caretEnsemble/versions/2.0.1/topics/caretEnsemble) function was used to determine the optimal linear weighting of the algorithms that minimized RMSE (i.e., discrepancy between actual writing quality scores and predicted quality scores) in the resamples from Step 4. The [_varImp()_](https://www.rdocumentation.org/packages/caret/versions/6.0-86/topics/varImp) function of _caretEnsemble_ was used to generate estimates of relative predictor importance for the overall ensemble model and for each individual algorithm.
 
 ### 6. Generate Predicted Quality Scores from each Ensemble
 
-The _predict()_ function of _caretEnsemble_ was used to generate/store predicted quality scores for the ensemble models.
+The [_predict()_](https://www.rdocumentation.org/packages/caretEnsemble/versions/2.0.1/topics/predict.caretList) function of _caretEnsemble_ was used to generate/store predicted quality scores for the ensemble models.
 
 ### 7. Average Scores to get Final Predicted Quality Scores
 
