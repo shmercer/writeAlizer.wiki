@@ -26,11 +26,11 @@ Depending on the specific scoring model, ReaderBench, Coh-Metrix, and/or GAMET o
 ### 2. Pre-Process Data
 Two types of automated data pre-processing were done using the [_preProcess()_](https://www.rdocumentation.org/packages/caret/versions/6.0-86/topics/preProcess) function in _caret_:
 1. Type 1 (Select Predictors)
-   * Predictors from the output file with near zero variance (defined based on defaults in the [nearZeroVar()](https://www.rdocumentation.org/packages/caret/versions/6.0-76/topics/nearZeroVar) function) were removed, and the remaining predictors were standardized.
+   * Predictors from the output file with near zero variance (defined based on defaults in the [_nearZeroVar()_](https://www.rdocumentation.org/packages/caret/versions/6.0-76/topics/nearZeroVar) function) were removed, and the remaining predictors were standardized.
    * Highly correlated | _r_ > .90 | predictors were identified, with the predictor that had the highest mean correlation with all of the other predictors removed.
    * The reduced set of predictors was submitted to the next step of the analysis.
 2. Type 2 (Extract Principal Components)
-   * Predictors from the output file with near zero variance (defined based on defaults in the [nearZeroVar()](https://www.rdocumentation.org/packages/caret/versions/6.0-76/topics/nearZeroVar) function) were removed, and the remaining predictors were standardized.
+   * Predictors from the output file with near zero variance (defined based on defaults in the [_nearZeroVar()_](https://www.rdocumentation.org/packages/caret/versions/6.0-76/topics/nearZeroVar) function) were removed, and the remaining predictors were standardized.
    * Enough principal components to retain 95% of the total variance in the predictors were extracted.
    * Principal component scores were submitted to the next step of the analysis.
 
