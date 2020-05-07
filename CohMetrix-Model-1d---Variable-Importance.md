@@ -2,7 +2,8 @@
 
 ## Coh-Metrix Model 1d
 
-This model used Coh-Metrix scores from 7 min narrative writing samples (If I had a magic pencil...) from 136 students in the fall of Grades 2-5 (Mercer et al., 2019) to predict holistic writing quality on the samples (elo ratings calculated from paired comparisons).
+This model used Coh-Metrix scores from 7 min narrative writing samples ("I once
+had a magic pencil and ...") from 136 students in the fall of Grades 2-5 (Mercer et al., 2019) to predict holistic writing quality on the samples (elo ratings calculated from paired comparisons).
 
 Principal component scores were generated during data pre-processing (see section on [Scoring Model Development](https://github.com/shmercer/writeAlizer/wiki/Scoring-Model-Development) for more details).
 
@@ -87,7 +88,7 @@ pre-processing is used (so all values for svm are 0).
 
 Detailed information on Coh-Metrix abbreviations and indices is available [here](http://cohmetrix.memphis.edu/cohmetrixhome/documentation_indices.html).
 
-Due to space limitations, loadings for only the first ten principal components 
+Due to space limitations, loadings for only the first ten principal components
 are displayed. Contact the package author for information on loadings for all components.
 
 | Metric    | RC2   | RC1   | RC4   | RC3   | RC8   | RC5   | RC6   | RC7   | RC10  | RC9   |

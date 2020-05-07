@@ -2,7 +2,8 @@
 
 ## ReaderBench Model 1e
 
-This model used ReaderBench scores from 7 min narrative writing samples (If I had a magic pencil...) from 131 students in the winter of Grades 2-5 (Mercer et al., 2019) to predict holistic writing quality on the samples (elo ratings calculated from paired comparisons).
+This model used ReaderBench scores from 7 min narrative writing samples ("I once
+had a magic pencil and ...") from 131 students in the winter of Grades 2-5 (Mercer et al., 2019) to predict holistic writing quality on the samples (elo ratings calculated from paired comparisons).
 
 Principal component scores were generated during data pre-processing (see section on [Scoring Model Development](https://github.com/shmercer/writeAlizer/wiki/Scoring-Model-Development) for more details).
 

@@ -2,7 +2,8 @@
 
 ## Coh-Metrix Model 1a
 
-This model used Coh-Metrix scores from 7 min narrative writing samples ("If I had a magic pencil...") from 136 students in the fall of Grades 2-5 (Mercer et al., 2019) to predict holistic writing quality on the samples (elo ratings calculated from paired comparisons).
+This model used Coh-Metrix scores from 7 min narrative writing samples ("I once
+had a magic pencil and ...") from 136 students in the fall of Grades 2-5 (Mercer et al., 2019) to predict holistic writing quality on the samples (elo ratings calculated from paired comparisons).
 
 Highly correlated Coh-Metrix metrics (_r_ > |.90|) were excluded during pre-processing (see section on [Scoring Model Development](https://github.com/shmercer/writeAlizer/wiki/Scoring-Model-Development) for more details).
 
