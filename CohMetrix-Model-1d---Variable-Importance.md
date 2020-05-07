@@ -87,6 +87,9 @@ pre-processing is used (so all values for svm are 0).
 
 Detailed information on Coh-Metrix abbreviations and indices is available [here](http://cohmetrix.memphis.edu/cohmetrixhome/documentation_indices.html).
 
+Due to space limitations, loadings for only the first ten principal components 
+are displayed. Contact the package author for information on loadings for all components.
+
 | Metric    | RC2   | RC1   | RC4   | RC3   | RC8   | RC5   | RC6   | RC7   | RC10  | RC9   |
 |:----------|:------|:------|:------|:------|:------|:------|:------|:------|:------|:------|
 | DESSC     | -0.01 | 0.8   | 0.31  | -0.06 | -0.06 | 0.02  | -0.04 | 0.05  | 0.29  | 0.01  |
