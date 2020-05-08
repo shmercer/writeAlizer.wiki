@@ -2,7 +2,7 @@
 
 ## General Description
 
-Coh-Metrix Model 1 is an ensemble (formed by averaging predicted quality scores) of the following six models:
+Coh-Metrix Model 1 is an ensemble (formed by averaging predicted quality scores) of the following six sub-models:
 
 * [Coh-Metrix Model 1a](https://github.com/shmercer/writeAlizer/wiki/CohMetrix-Model-1a---Variable-Importance)
 * [Coh-Metrix Model 1b](https://github.com/shmercer/writeAlizer/wiki/CohMetrix-Model-1b---Variable-Importance)
@@ -11,7 +11,7 @@ Coh-Metrix Model 1 is an ensemble (formed by averaging predicted quality scores)
 * [Coh-Metrix Model 1e](https://github.com/shmercer/writeAlizer/wiki/CohMetrix-Model-1e---Variable-Importance)
 * [Coh-Metrix Model 1f](https://github.com/shmercer/writeAlizer/wiki/CohMetrix-Model-1f---Variable-Importance)
 
-Full details of each model are available in the links above.
+Full details of each sub-model are available in the links above.
 
 All of these models used Coh-Metrix scores on 7 min narrative writing samples ("I once had a magic pencil and ...") from students in the fall, winter, and spring of Grades 2-5 (Mercer et al., 2019) to predict holistic writing quality on the samples (elo ratings calculated from paired comparisons).
 
