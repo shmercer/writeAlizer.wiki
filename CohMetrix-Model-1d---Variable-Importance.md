@@ -75,6 +75,9 @@ pre-processing is used (so all values for svm are 0).
 | PC23   | 0.04  | 0.37  | 0     | 0   | 0    | 1.27  | 0     | 0     |
 
 ### Proportion of Variance by Varimax Rotated Component (RC)
+Due to space limitations, loadings for only the first ten principal components
+are displayed. The full PCA results are available [here](https://raw.githubusercontent.com/wiki/shmercer/writeAlizer/output/coh_model1d_full_pca.txt)
+
 | Variable              | RC2   | RC1   | RC4  | RC3  | RC8  | RC5  | RC6  | RC7  | RC10 | RC9  |
 |:----------------------|:------|:------|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
 | SS loadings           | 14.67 | 14.32 | 5.99 | 5.95 | 5.14 | 4.89 | 4.76 | 4.01 | 4.00 | 3.01 |
@@ -87,9 +90,6 @@ pre-processing is used (so all values for svm are 0).
 ### Varimax Rotated Loadings
 
 Detailed information on Coh-Metrix abbreviations and indices is available [here](http://cohmetrix.memphis.edu/cohmetrixhome/documentation_indices.html).
-
-Due to space limitations, loadings for only the first ten principal components
-are displayed. Contact the package author for information on loadings for all components.
 
 | Metric    | RC2   | RC1   | RC4   | RC3   | RC8   | RC5   | RC6   | RC7   | RC10  | RC9   |
 |:----------|:------|:------|:------|:------|:------|:------|:------|:------|:------|:------|
