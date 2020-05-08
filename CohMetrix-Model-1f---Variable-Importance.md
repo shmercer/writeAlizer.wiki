@@ -72,6 +72,9 @@ pre-processing is used (so all values for svm are 0).
 | PC27   | 0.05  | 0.43  | 0     | 0   | 0     | 0.5   | 0     | 0    |
 
 ### Proportion of Variance by Varimax Rotated Component (RC)
+
+Due to space limitations, loadings for only the first ten principal components
+are displayed. The full PCA results are available [here](/output/coh_model1f_full_pca.txt).
 | Variable              | RC1   | RC2   | RC4  | RC10 | RC5  | RC3  | RC8  | RC6  | RC7  | RC9  |
 |:----------------------|:------|:------|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
 | SS loadings           | 18.09 | 16.04 | 6.14 | 4.86 | 4.81 | 4.44 | 4.37 | 4.20 | 3.86 | 2.98 |
@@ -84,8 +87,7 @@ pre-processing is used (so all values for svm are 0).
 
 Detailed information on Coh-Metrix abbreviations and indices is available [here](http://cohmetrix.memphis.edu/cohmetrixhome/documentation_indices.html).
 
-Due to space limitations, loadings for only the first ten principal components
-are displayed. Contact the package author for information on loadings for all components.
+
 
 | Metric    | RC1   | RC2   | RC4   | RC10  | RC5   | RC3   | RC8   | RC6   | RC7   | RC9   |
 |:----------|:------|:------|:------|:------|:------|:------|:------|:------|:------|:------|
