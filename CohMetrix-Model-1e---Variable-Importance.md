@@ -74,6 +74,8 @@ pre-processing is used (so all values for svm are 0).
 | PC30   | 0.36  | 0.82  | 0     | 0   | 0    | 1.41  | 0     | 0     |
 
 ### Proportion of Variance by Varimax Rotated Component (RC)
+Due to space limitations, loadings for only the first ten principal components
+are displayed. The full PCA results are available [here](https://raw.githubusercontent.com/wiki/shmercer/writeAlizer/output/coh_model1e_full_pca.txt)
 | Variable              | RC1   | RC3   | RC2  | RC4  | RC5  | RC6  | RC7  | RC10 | RC9  | RC8  |
 |:----------------------|:------|:------|:-----|:-----|:-----|:-----|:-----|:-----|:-----|:-----|
 | SS loadings           | 17.16 | 14.47 | 6.31 | 5.42 | 5.10 | 5.09 | 4.07 | 3.84 | 3.40 | 3.20 |
