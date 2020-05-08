@@ -86,6 +86,9 @@ pre-processing is used (so all values for svm are 0).
 | PC41   | 0.06 | 0    | 0     | 0   | 0    | 0.6   | 0     | 0     |
 
 ### Proportion of Variance by Varimax Rotated Component (RC)
+Due to space limitations, loadings for only the first five principal components
+are displayed. The full PCA results are available [here](https://raw.githubusercontent.com/wiki/shmercer/writeAlizer/output/rb_model1e_full_pca.txt)
+
 | Variable              | RC1   | RC2   | RC3   | RC4  | RC5  |
 |:----------------------|:------|:------|:------|:-----|:-----|
 | SS loadings           | 46.99 | 34.24 | 14.94 | 7.95 | 6.95 |
@@ -97,9 +100,6 @@ pre-processing is used (so all values for svm are 0).
 ### Varimax Rotated Loadings
 
 Abbreviated ReaderBench metric names can be found [here](https://git.readerbench.com/ReaderBench/ReaderBench/-/wikis/core-concepts/complexity-indices).
-
-Due to space limitations, loadings for only the first five principal components
-are displayed. Contact the package author for information on loadings for all components.
 
 | Metric                    | RC1   | RC2   | RC3   | RC4   | RC5   |
 |:--------------------------|:------|:------|:------|:------|:------|
