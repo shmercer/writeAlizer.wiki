@@ -6,7 +6,7 @@ ReaderBench Model 1 is an ensemble (formed by averaging predicted quality scores
 
 * [ReaderBench Model 1a](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-1a---Variable-Importance)
 * [ReaderBench Model 1b](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-1b---Variable-Importance)
-* [ReaderBench Model 1c](https://github.com/shmercer/writeAlizer/wiki/CohMetrix-Model-1c---Variable-Importance)
+* [ReaderBench Model 1c](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-1c---Variable-Importance)
 * [ReaderBench Model 1d](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-1d---Variable-Importance)
 * [ReaderBench Model 1e](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-1e---Variable-Importance)
 * [ReaderBench Model 1f](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-1f---Variable-Importance)
