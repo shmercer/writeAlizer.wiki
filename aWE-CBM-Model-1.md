@@ -12,10 +12,11 @@ Mercer, S. H., Keller-Margulis, M. A., Faith, E. L., Reid, E. K., & Ochs, S. (20
 
 The CWS and CIWS models are detailed below (from Mercer et al., in press).
 
-ercer, S. H., Cannon, J. E., Squires, B., Guo, Y., & Pinco, E. (in press). Accuracy of automated written expression curriculum-based measurement scoring. *Canadian Journal of School Psychology.* [link to accepted manuscript](https://doi.org/10.31219/osf.io/yrvq5)
+Mercer, S. H., Cannon, J. E., Squires, B., Guo, Y., & Pinco, E. (in press). Accuracy of automated written expression curriculum-based measurement scoring. *Canadian Journal of School Psychology.* [link to accepted manuscript](https://doi.org/10.31219/osf.io/yrvq5)
 
 
 ##Correct Word Sequences Model
+
 | Metric      | Overall | GBM   | SVM   | ENET  | MARS  |
 |:------------|:--------|:------|:------|:------|:------|
 | Word Count  | 75.48   | 86.79 | 67.10 | 77.17 | 77.84 |
@@ -30,6 +31,7 @@ ercer, S. H., Cannon, J. E., Squires, B., Guo, Y., & Pinco, E. (in press). Accur
 Note. The weightings sum to 100; thus, they can be viewed as the percentage contribution of each metric to the predicted scores. Overall = the ensemble model of all algorithms, GBM = stochastic gradient boosted regression trees, SVM = support vector machines (radial kernel), ENET = elastic net regression, MARS = bagged multivariate adaptive regression splines. The following regression equation was used to weight the algorithms in the CWS ensemble model: .162 + .074 * GBM + .281 * SVM + .001 * ENET + .642 * MARS.
 
 ##Correct Minus Incorrect Word Sequences Model
+
 | Metric      | Overall | GBM   | SVM   | ENET  | MARS  |
 |:------------|:--------|:------|:------|:------|:------|
 | Word Count  | 55.60   | 55.76 | 47.57 | 61.43 | 61.35 |
