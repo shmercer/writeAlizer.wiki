@@ -5,4 +5,8 @@
 * Scoring details for each available model, including the relative importance of each ReaderBench or Coh-Metrix indicator.
   * [Coh-Metrix Model 1](https://github.com/shmercer/writeAlizer/wiki/CohMetrix-Model-1)
   * [ReaderBench Model 1](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-1)
-* A worked example demonstrating how to generate automated quality scores, with sample R code.
+  * [Automated Written Expression CBM Model 1](https://github.com/shmercer/writeAlizer/wiki/aWE-CBM-Model-1)
+* A worked example demonstrating how to generate automated quality scores, with sample R code [in development]. For now, documentation of the file import and predict_quality() functions, and examples of their use, can be found in the R package help file after installation.
+```
+help("writeAlizer")
+```
