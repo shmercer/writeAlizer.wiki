@@ -42,4 +42,5 @@ Note. The weightings sum to 100; thus, they can be viewed as the percentage cont
 | Duplication | 0.28    | 0.10  | 0.76  | 0.00  | 0.00  |
 | Typography  | 1.37    | 0.41  | 0.07  | 1.55  | 2.97  |
 | White Space | 0.34    | 0.04  | 0.60  | 1.22  | 0.00  |
+
 Note. The weightings sum to 100; thus, they can be viewed as the percentage contribution of each metric to the predicted scores. Overall = the ensemble model of all algorithms, GBM = stochastic gradient boosted regression trees, SVM = support vector machines (radial kernel), ENET = elastic net regression, MARS = bagged multivariate adaptive regression splines. The following equation was used for the CIWS model: -.170 + .180 * GBM + .346 * SVM + .100 * ENET + .375 * MARS.
