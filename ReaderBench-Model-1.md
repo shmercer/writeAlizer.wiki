@@ -18,3 +18,7 @@ All of these models used ReaderBench scores on 7 min narrative writing samples (
 More details on the sample are available in Mercer et al. (2019).
 
 Mercer, S. H., Keller-Margulis, M. A., Faith, E. L., Reid, E. K., & Ochs, S. (2019). The potential for automated text evaluation to improve the technical adequacy of written expression curriculum-based measurement. _Learning Disability Quarterly, 42_, 117-128. [https://doi.org/10.1177/0731948718803296](https://doi.org/10.1177/0731948718803296)
+
+This scoring model was evaluated in the following publication:
+
+Keller-Margulis, M. A., Mercer, S. H., & Matta, M. (in press). Validity of automated text evaluation tools for written-expression curriculum-based measurement: A comparison study. *Reading and Writing: An Interdisciplinary Journal.* [link to pre-print of accepted article](https://doi.org/10.31219/osf.io/gcetv)
