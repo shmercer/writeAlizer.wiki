@@ -10,9 +10,10 @@ More details on the sample are available in Mercer et al. (2019).
 
 Mercer, S. H., Keller-Margulis, M. A., Faith, E. L., Reid, E. K., & Ochs, S. (2019). The potential for automated text evaluation to improve the technical adequacy of written expression curriculum-based measurement. Learning Disability Quarterly, 42, 117-128. https://doi.org/10.1177/0731948718803296
 
-The CWS and CIWS models are detailed below (from Mercer et al., in press).
+The CWS and CIWS models are detailed below (from Mercer et al., 2021).
 
-Mercer, S. H., Cannon, J. E., Squires, B., Guo, Y., & Pinco, E. (in press). Accuracy of automated written expression curriculum-based measurement scoring. *Canadian Journal of School Psychology.* [link to accepted manuscript](https://doi.org/10.31219/osf.io/yrvq5)
+Mercer, S. H., Cannon, J. E., Squires, B., Guo, Y., & Pinco, E. (2021). Accuracy of automated written expression curriculum-based measurement scoring. *Canadian Journal of School Psychology, 36*, 304-317. [https://doi.org/10.1177/0829573520987753](https://doi.org/10.1177/0829573520987753)
+[link to pre-print of accepted article](https://doi.org/10.31219/osf.io/yrvq5)
 
 
 ## Correct Word Sequences Model
