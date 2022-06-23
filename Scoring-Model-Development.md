@@ -6,7 +6,6 @@ The _[caret](https://cran.r-project.org/web/packages/caret/index.html)_ and _[ca
 * Random forest regression (package _[randomForest](https://cran.r-project.org/web/packages/randomForest/index.html)_)
 * Cubist regression (package _[Cubist](https://cran.r-project.org/package=Cubist)_)
 * Support vector machines with a radial kernel (package _[kernlab](https://cran.r-project.org/package=kernlab)_)
-* Elastic net regression (package _[glmnet](https://cran.r-project.org/package=glmnet)_)
 * Bagged multivariate adaptive regression splines (package _[earth](https://cran.r-project.org/package=earth)_)
 * Stochastic gradient boosted trees (package _[gbm](https://cran.r-project.org/package=gbm)_)
 * Partial least squares regression (package _[pls](https://cran.r-project.org/package=pls)_)
@@ -24,15 +23,11 @@ The following flowchart provides an overview of the scoring model development wo
 Depending on the specific scoring model, ReaderBench, Coh-Metrix, and/or GAMET output files were imported into R using functions similar to the import_XXXX.R functions in writeAlizer (see [https://github.com/shmercer/writeAlizer/blob/master/R/file_utilities.R](https://github.com/shmercer/writeAlizer/blob/master/R/file_utilities.R))
 
 ### 2. Pre-Process Data
-Two types of automated data pre-processing were done using the [_preProcess()_](https://www.rdocumentation.org/packages/caret/versions/6.0-86/topics/preProcess) function in _caret_:
-* Type 1 (Select Predictors)
+Automated data pre-processing were done using the [_preProcess()_](https://www.rdocumentation.org/packages/caret/versions/6.0-86/topics/preProcess) function in _caret_:
+* Select Predictors
    * Predictors from the output file with near zero variance (defined based on defaults in the [_nearZeroVar()_](https://www.rdocumentation.org/packages/caret/versions/6.0-76/topics/nearZeroVar) function) were removed, and the remaining predictors were standardized.
    * Highly correlated | _r_ > .90 | predictors were identified, with the predictor that had the highest mean correlation with all of the other predictors removed.
    * The reduced set of predictors was submitted to the next step of the analysis.
-* Type 2 (Extract Principal Components)
-   * Predictors from the output file with near zero variance (defined based on defaults in the [_nearZeroVar()_](https://www.rdocumentation.org/packages/caret/versions/6.0-76/topics/nearZeroVar) function) were removed, and the remaining predictors were standardized.
-   * Enough principal components to retain 95% of the total variance in the predictors were extracted.
-   * Principal component scores were submitted to the next step of the analysis.
 
 ### 3. Determine Optimal Tuning Parameters
 
@@ -40,7 +35,6 @@ The following tuning hyperparameters were optimized based on resampling (repeate
 * Random forest regression: mtry
 * Cubist regression: committees, neighbors
 * Support vector machines: sigma, C
-* Elastic net regression: alpha, lambda
 * Bagged multivariate adaptive regression splines: nprune, degree
 * Stochastic gradient boosted trees: n.trees, interaction.depth, shrinkage, n.minobsinnode
 * Partial least squares regression: ncomp
@@ -51,7 +45,7 @@ A model for each algorithm was fit with the hyperparameters set to the optimal v
 
 ### 5. Estimate an Ensemble Model to Combine the Algorithms
 
-The [_caretEnsemble()_](https://www.rdocumentation.org/packages/caretEnsemble/versions/2.0.1/topics/caretEnsemble) function was used to determine the optimal linear weighting of the algorithms that minimized RMSE (i.e., discrepancy between actual writing quality scores and predicted quality scores) in the resamples from Step 4. The [_varImp()_](https://www.rdocumentation.org/packages/caret/versions/6.0-86/topics/varImp) function of _caretEnsemble_ was used to generate estimates of relative predictor importance for the overall ensemble model and for each individual algorithm.
+The [_caretEnsemble()_](https://www.rdocumentation.org/packages/caretEnsemble/versions/2.0.1/topics/caretEnsemble) function was used to determine the optimal linear weighting of the algorithms that minimized RMSE (i.e., discrepancy between actual writing quality scores and predicted quality scores) in the resamples from Step 4. Algorithms with near zero or negative weights were removed from the ensemble models. The [_varImp()_](https://www.rdocumentation.org/packages/caret/versions/6.0-86/topics/varImp) function of _caretEnsemble_ was used to generate estimates of relative predictor importance for the overall ensemble model and for each individual algorithm.
 
 ### 6. Generate Predicted Quality Scores from each Ensemble
 
