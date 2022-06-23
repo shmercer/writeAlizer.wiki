@@ -2,7 +2,7 @@
 
 ## General Description
 
-Model 1 has been replaced by the greatly simplified [Model 2](https://github.com/shmercer/writeAlizer/wiki/CohMetrix-Model-2.md). Model 2 is recommended for current use.
+Model 1 has been replaced by the greatly simplified [Model 2](https://github.com/shmercer/writeAlizer/wiki/CohMetrix-Model-2). Model 2 is recommended for current use.
 
 Coh-Metrix Model 1 is an ensemble (formed by averaging predicted quality scores) of the following six sub-models:
 

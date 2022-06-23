@@ -2,7 +2,7 @@
 
 ## General Description
 
-Coh-Metrix Model 2 is a simplified version of [Model 1](https://github.com/shmercer/writeAlizer/wiki/CohMetrix-Model-1.md). Model 2 is recommended for current use.
+Coh-Metrix Model 2 is a simplified version of [Model 1](https://github.com/shmercer/writeAlizer/wiki/CohMetrix-Model-1). Model 2 is recommended for current use.
 
 Coh-Metrix Model 2 is an ensemble (formed by averaging predicted quality scores) of the following three sub-models:
 

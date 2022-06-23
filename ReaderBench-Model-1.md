@@ -2,7 +2,7 @@
 
 ## General Description
 
-Model 1 has been replaced by the greatly simplified [Model 2](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-2.md) that better handles multi-paragraph compositions. Model 2 is recommended for current use.
+Model 1 has been replaced by the greatly simplified [Model 2](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-2) that better handles multi-paragraph compositions. Model 2 is recommended for current use.
 
 ReaderBench Model 1 is an ensemble (formed by averaging predicted quality scores) of the following six sub-models:
 

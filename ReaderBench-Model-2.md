@@ -2,7 +2,7 @@
 
 ## General Description
 
-ReaderBench Model 2 is a simplified version of [Model 1](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-1.md) that better handles multi-paragraph compositions, and Model 2 is recommended for current use. Model 2 is an ensemble (formed by averaging predicted quality scores) of the following three sub-models:
+ReaderBench Model 2 is a simplified version of [Model 1](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-1) that better handles multi-paragraph compositions, and Model 2 is recommended for current use. Model 2 is an ensemble (formed by averaging predicted quality scores) of the following three sub-models:
 
 * [ReaderBench Model 2a](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-2a---Variable-Importance)
 * [ReaderBench Model 2b](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-2b---Variable-Importance)
