@@ -2,6 +2,8 @@
 
 ## General Description
 
+Model 1 has been replaced by the greatly simplified [Model 2](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-2.md) that better handles multi-paragraph compositions. Model 2 is recommended for current use.
+
 ReaderBench Model 1 is an ensemble (formed by averaging predicted quality scores) of the following six sub-models:
 
 * [ReaderBench Model 1a](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-1a---Variable-Importance)
@@ -21,7 +23,9 @@ Mercer, S. H., Keller-Margulis, M. A., Faith, E. L., Reid, E. K., & Ochs, S. (20
 
 This scoring model was evaluated in the following publications:
 
-Mercer, H. H., & Cannon, J. E. (in press). Validity of automated learning progress assessment in English written expression for students with learning difficulties. *Journal for Educational Research Online*. [link to pre-print of accepted article](https://doi.org/10.31219/osf.io/yh3zj)
+Matta, M., Mercer, S. H., & Keller-Margulis, M. A. (in press). Evaluating validity and bias for hand-calculated and automated written expression curriculum-based measurement scores. *Assessment in Education: Principles, Policy & Practice*. [https://doi.org/10.1080/0969594X.2022.2043240](https://doi.org/10.1080/0969594X.2022.2043240)
+
+Mercer, H. H., & Cannon, J. E. (2022). Validity of automated learning progress assessment in English written expression for students with learning difficulties. *Journal for Educational Research Online, 14*, 39-60. [https://doi.org/10.31244/jero.2022.01.03](https://doi.org/10.31244/jero.2022.01.03)
 
 Keller-Margulis, M. A., Mercer, S. H., & Matta, M. (2021). Validity of automated text evaluation tools for written-expression curriculum-based measurement: A comparison study. *Reading and Writing: An Interdisciplinary Journal, 34*, 2461-2480. [https://doi.org/10.1007/s11145-021-10153-6](https://doi.org/10.1007/s11145-021-10153-6)  
 [link to pre-print of accepted article](https://doi.org/10.31219/osf.io/gcetv)
