@@ -1,3 +1,5 @@
+![writeAlizer Logo](https://www.dropbox.com/s/bxgse42uf44k6me/wA_logo.png?raw=1)
+
 # Welcome to the writeAlizer wiki!
 
 ## Table of Contents
