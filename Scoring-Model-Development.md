@@ -9,6 +9,7 @@ The _[caret](https://cran.r-project.org/web/packages/caret/index.html)_ and _[ca
 * Bagged multivariate adaptive regression splines (package _[earth](https://cran.r-project.org/package=earth)_)
 * Stochastic gradient boosted trees (package _[gbm](https://cran.r-project.org/package=gbm)_)
 * Partial least squares regression (package _[pls](https://cran.r-project.org/package=pls)_)
+* Elasticnet regression (package _[elasticnet](https://cran.r-project.org/package=elasticnet)_)
 
 These algorithms are described in detail in the following references (among others):
 * Hastie, T., Tibshirani, R., & Friedman, J. (2009). _The elements of statistical learning: Data mining, inference, and prediction_ (2nd ed.). Springer. [https://doi.org/10.1007/b94608](https://doi.org/10.1007/b94608)
@@ -38,6 +39,7 @@ The following tuning hyperparameters were optimized based on resampling (repeate
 * Bagged multivariate adaptive regression splines: nprune, degree
 * Stochastic gradient boosted trees: n.trees, interaction.depth, shrinkage, n.minobsinnode
 * Partial least squares regression: ncomp
+* Elastic net regression: fraction, lambda
 
 ### 4. Final/Optimal Model for each Algorithm
 

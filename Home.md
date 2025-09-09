@@ -12,6 +12,8 @@
   * [ReaderBench Model 2](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-2)
   * [ReaderBench Model 3](https://github.com/shmercer/writeAlizer/wiki/ReaderBench-Model-3)
   * [Automated Written Expression CBM Model 1](https://github.com/shmercer/writeAlizer/wiki/aWE-CBM-Model-1)
+
+## Usage  
 * Documentation of the file import and predict_quality() functions, and examples of their use, can be found in the R package help file after installation.
 ```
 help("writeAlizer")
