@@ -14,7 +14,5 @@
   * [Automated Written Expression CBM Model 1](https://github.com/shmercer/writeAlizer/wiki/aWE-CBM-Model-1)
 
 ## Usage  
-* Documentation of the file import and predict_quality() functions, and examples of their use, can be found in the R package help file after installation.
-```
-help("writeAlizer")
-```
+* For a step‑by‑step walkthrough of installing and using writeAlizer, see the online tutorial: https://shmercer.github.io/writeAlizer/articles/writealizer-getting-started.html
+* Documentation of writeAlizer functions can be found here: https://shmercer.github.io/writeAlizer/reference/index.html
